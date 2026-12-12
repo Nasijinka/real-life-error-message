@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "ERR_SOCK_404: Matching sock not found; last seen entering the dryer "
-    "as a pair, it has requested witness protection."
+    "ERR_SOCK_404: Left sock not found; entered the dryer as a pair, "
+    "exited single, and now refuses to discuss the dryer."
 )
 
 
